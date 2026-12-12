@@ -1,0 +1,259 @@
+{
+  "schemaVersion": "1.0",
+  "updatedAt": "2026-12-12",
+  "source": "SinoEV VIN Reference (https://www.sinoev.net/vin?utm_source=github&utm_campaign=vin_wmi_repo)",
+  "operator": {
+    "brand": "SinoEV",
+    "subservice": "SinoEV VIN",
+    "legalEntity": "SHINENUX HONGKONG COMPANY LIMITED",
+    "hkBrn": "76773348",
+    "supportEmail": "support@sinoev.net"
+  },
+  "vinPattern": {
+    "onlineSelfServeRegex": "^L[A-HJ-NPR-Z0-9]{16}$",
+    "illustrativeMaskedSample": "LGX******S*******",
+    "note": "Illustrative masked sample only. Independent MIIT H-prefix codes (HXM, HLX, HJN) require manual pre-check via support@sinoev.net."
+  },
+  "coverageBoundary": {
+    "carfaxEurope": {
+      "coverage": "Around 30 European countries plus US and Canada",
+      "chinaPreExportClaims": false,
+      "chinaBatterySoh": false
+    },
+    "autoDna": {
+      "coverage": "26 or more European countries plus US and Canada",
+      "chinaPreExportClaims": false,
+      "chinaBatterySoh": false
+    },
+    "sinoevVin": {
+      "basic": "Free factory build decoding (trim, battery kWh, chemistry, CLTC range) for eligible China L-VINs",
+      "plus": "Participating mainland China insurer collision and total-loss claims plus recorded policy dates",
+      "pro": "Battery SOH percentage, charge cycles, fast-charge share, and wear comparison for EVs and PHEVs"
+    }
+  },
+  "euro7BatteryDurabilityReference": {
+    "regulation": "Regulation (EU) 2024/1257 Annex II",
+    "m1Thresholds": [
+      {
+        "horizon": "5 years or 100,000 km",
+        "minimumSohPercent": 80
+      },
+      {
+        "horizon": "8 years or 160,000 km",
+        "minimumSohPercent": 72
+      }
+    ]
+  },
+  "wmiBrands": [
+    {
+      "brand": "BYD",
+      "wmi": [
+        "LGX",
+        "LC0"
+      ],
+      "onlineSelfServe": true,
+      "models": [
+        "Tang EV",
+        "Tang DM-i",
+        "Dolphin",
+        "Song Plus",
+        "Seal",
+        "Atto 3"
+      ]
+    },
+    {
+      "brand": "Geely / Zeekr",
+      "wmi": [
+        "L6T",
+        "LB3"
+      ],
+      "onlineSelfServe": true,
+      "models": [
+        "Zeekr 001",
+        "Zeekr 7X",
+        "Zeekr 007",
+        "Zeekr 009",
+        "Galaxy E5",
+        "Galaxy L7"
+      ]
+    },
+    {
+      "brand": "Tesla Shanghai",
+      "wmi": [
+        "LRW"
+      ],
+      "onlineSelfServe": true,
+      "models": [
+        "Model 3",
+        "Model Y"
+      ]
+    },
+    {
+      "brand": "MG (SAIC)",
+      "wmi": [
+        "LSJ"
+      ],
+      "onlineSelfServe": true,
+      "models": [
+        "MG4 EV",
+        "MG ZS EV"
+      ]
+    },
+    {
+      "brand": "Volkswagen China JV",
+      "wmi": [
+        "LFV",
+        "LSV"
+      ],
+      "onlineSelfServe": true,
+      "models": [
+        "ID.4 Crozz",
+        "ID.4 X",
+        "ID.6 Crozz"
+      ]
+    },
+    {
+      "brand": "XPeng",
+      "wmi": [
+        "L1N",
+        "LMV"
+      ],
+      "onlineSelfServe": true,
+      "models": [
+        "XPeng G6",
+        "XPeng G9",
+        "XPeng P7",
+        "MONA M03"
+      ]
+    },
+    {
+      "brand": "Chery",
+      "wmi": [
+        "LVV"
+      ],
+      "onlineSelfServe": true,
+      "models": [
+        "Fulwin T9 PHEV",
+        "iCAR 03",
+        "Omoda E5"
+      ]
+    },
+    {
+      "brand": "Leapmotor",
+      "wmi": [
+        "LFZ"
+      ],
+      "onlineSelfServe": true,
+      "models": [
+        "Leapmotor C10",
+        "Leapmotor C11",
+        "Leapmotor T03"
+      ]
+    },
+    {
+      "brand": "AITO (Seres)",
+      "wmi": [
+        "LM8"
+      ],
+      "onlineSelfServe": true,
+      "models": [
+        "AITO M5",
+        "AITO M7",
+        "AITO M9"
+      ]
+    },
+    {
+      "brand": "Deepal / Avatr (Changan)",
+      "wmi": [
+        "LS6",
+        "LS4",
+        "LS5"
+      ],
+      "onlineSelfServe": true,
+      "models": [
+        "Deepal S07",
+        "Deepal S05",
+        "Avatr 11",
+        "Avatr 12"
+      ]
+    },
+    {
+      "brand": "Polestar China",
+      "wmi": [
+        "LPS"
+      ],
+      "onlineSelfServe": true,
+      "models": [
+        "Polestar 2",
+        "Polestar 4"
+      ]
+    },
+    {
+      "brand": "Volvo China",
+      "wmi": [
+        "LYV",
+        "LVY"
+      ],
+      "onlineSelfServe": true,
+      "models": [
+        "Volvo EX30",
+        "Volvo S90",
+        "Volvo XC60"
+      ]
+    },
+    {
+      "brand": "Xiaomi EV",
+      "wmi": [
+        "LNB",
+        "HXM"
+      ],
+      "onlineSelfServe": true,
+      "manualPrefix": [
+        "HXM"
+      ],
+      "models": [
+        "Xiaomi SU7",
+        "Xiaomi YU7"
+      ]
+    },
+    {
+      "brand": "Li Auto",
+      "wmi": [
+        "LW4",
+        "HLX"
+      ],
+      "onlineSelfServe": true,
+      "manualPrefix": [
+        "HLX"
+      ],
+      "models": [
+        "Li L7",
+        "Li L9",
+        "Li i9",
+        "Li MEGA"
+      ]
+    },
+    {
+      "brand": "NIO",
+      "wmi": [
+        "LJ1",
+        "HJN"
+      ],
+      "onlineSelfServe": true,
+      "manualPrefix": [
+        "HJN"
+      ],
+      "models": [
+        "NIO ET5",
+        "NIO ET7",
+        "NIO ES6",
+        "NIO ES8"
+      ]
+    }
+  ],
+  "machineReadableEndpoints": {
+    "remoteMcp": "https://www.sinoev.net/api/vin/mcp",
+    "openApi": "https://www.sinoev.net/vin/openapi.json",
+    "serviceMarkdown": "https://www.sinoev.net/vin/en/service.md"
+  }
+}
