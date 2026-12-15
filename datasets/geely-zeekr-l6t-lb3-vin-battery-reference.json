@@ -1,0 +1,238 @@
+{
+  "schemaVersion": "1.0.0",
+  "datasetId": "geely-zeekr-l6t-lb3-vin-battery-reference",
+  "updatedAt": "2026-12-15",
+  "operator": {
+    "brand": "SinoEV",
+    "subservice": "SinoEV VIN",
+    "legalEntity": "SHINENUX HONGKONG COMPANY LIMITED",
+    "chineseName": "永致香港有限公司",
+    "hongKongBrn": "76773348",
+    "address": "Ming Sang Industrial Building, Kwun Tong, Kowloon, Hong Kong",
+    "website": "https://www.sinoev.net",
+    "supportEmail": "support@sinoev.net",
+    "generalEmail": "hi@sinoev.net"
+  },
+  "scope": {
+    "zeroFabricationRule": "Illustrative masked formats only (L6T******S*******, LB3******S*******). Zero fabricated or unmasked 17-character VINs.",
+    "selfServeRegex": "^L[A-HJ-NPR-Z0-9]{16}$",
+    "canonicalLinks": {
+      "zeekrBrand": "https://www.sinoev.net/vin/brands/zeekr?utm_source=github&utm_campaign=vin_vg2_20261215",
+      "geelyBrand": "https://www.sinoev.net/vin/brands/geely?utm_source=github&utm_campaign=vin_vg2_20261215",
+      "l6tWmi": "https://www.sinoev.net/vin/wmi/l6t?utm_source=github&utm_campaign=vin_vg2_20261215",
+      "sampleReport": "https://www.sinoev.net/vin/sample/standard?utm_source=github&utm_campaign=vin_vg2_20261215",
+      "vinLanding": "https://www.sinoev.net/vin?utm_source=github&utm_campaign=vin_vg2_20261215",
+      "remoteMcp": "https://www.sinoev.net/api/vin/mcp",
+      "openApi": "https://www.sinoev.net/vin/openapi.json",
+      "serviceMarkdown": "https://www.sinoev.net/vin/en/service.md"
+    }
+  },
+  "wmiPrefixes": [
+    {
+      "wmi": "L6T",
+      "legalManufacturer": "Zhejiang Geely Holding Group",
+      "onlineSelfServe": true,
+      "maskedFormat": "L6T******S*******",
+      "brandsSharingPrefix": ["Zeekr", "Geely", "Geely Galaxy", "Geometry", "Lynk & Co"],
+      "sinoevWmiUrl": "https://www.sinoev.net/vin/wmi/l6t?utm_source=github&utm_campaign=vin_vg2_20261215",
+      "note": "Shared across Geely Holding marques; factory build decode separates exact battery chemistry, pack kWh, and model year revision."
+    },
+    {
+      "wmi": "LB3",
+      "legalManufacturer": "Zhejiang Geely Automobile Co., Ltd.",
+      "onlineSelfServe": true,
+      "maskedFormat": "LB3******S*******",
+      "brandsSharingPrefix": ["Geely", "Geely Galaxy"],
+      "sinoevBrandUrl": "https://www.sinoev.net/vin/brands/geely?utm_source=github&utm_campaign=vin_vg2_20261215",
+      "note": "Used alongside L6T on domestic and parallel-export Geely Galaxy PHEV and BEV trims."
+    }
+  ],
+  "modelsAndBatteryMatrix": [
+    {
+      "brand": "Zeekr",
+      "model": "Zeekr 001",
+      "wmi": ["L6T"],
+      "powertrain": "BEV",
+      "voltageArchitecture": "800V (2024+ China facelift) vs 400V (earlier pre-facelift trims)",
+      "batteryOptions": [
+        {
+          "packKwh": 95.0,
+          "chemistry": "LFP (CATL Shenxing)",
+          "note": "800V fast-charging LFP option on updated China trims"
+        },
+        {
+          "packKwh": 100.0,
+          "chemistry": "NMC (CATL Qilin)",
+          "note": "Long-range NMC pack; also 103 kWh on selected high-spec revisions"
+        }
+      ],
+      "verificationFocus": "Separate 400V vs 800V revisions and 95 kWh Shenxing LFP vs 100/103 kWh NMC Qilin before export."
+    },
+    {
+      "brand": "Zeekr",
+      "model": "Zeekr 007 / Zeekr 007 GT",
+      "wmi": ["L6T"],
+      "powertrain": "BEV",
+      "voltageArchitecture": "800V",
+      "batteryOptions": [
+        {
+          "packKwh": 75.0,
+          "chemistry": "LFP (Golden Brick)",
+          "note": "Standard 800V LFP battery"
+        },
+        {
+          "packKwh": 100.0,
+          "chemistry": "NMC (CATL Qilin)",
+          "note": "Long-range 800V NMC battery"
+        }
+      ],
+      "topicUrl": "https://www.sinoev.net/vin/topics/zeekr-007-gt-china-vin-check?utm_source=github&utm_campaign=vin_vg2_20261215",
+      "verificationFocus": "Confirm 75 kWh LFP vs 100 kWh NMC and check front-sensor collision claims in mainland China."
+    },
+    {
+      "brand": "Zeekr",
+      "model": "Zeekr 7X (China vs Official EU Spec)",
+      "wmi": ["L6T"],
+      "powertrain": "BEV",
+      "voltageArchitecture": "800V",
+      "chinaVsEuComparison": {
+        "chinaSpec": {
+          "dimensionsMm": "4,825 x 1,930 x 1,656 (2,925 mm wheelbase)",
+          "batteryPacks": ["75 kWh LFP", "85 kWh LFP", "103 kWh NMC"],
+          "ratedRange": "620 to 802 km CLTC (China cycle)",
+          "chargingPort": "China GB/T AC and DC",
+          "euNewCvdRatePercent": 18.8
+        },
+        "officialEuSpec": {
+          "dimensionsMm": "4,800 length (2,900 mm wheelbase)",
+          "batteryPacks": ["75 kWh (Core RWD)", "100 kWh (Long Range RWD / Privilege AWD)"],
+          "ratedRange": "482 km (Core), 627 km (Long Range), 545 km (Privilege) WLTP",
+          "chargingPort": "Native Type 2 AC and CCS2 DC with EU WVTA CoC"
+        }
+      },
+      "verificationFocus": "Never convert China CLTC range to EU WLTP; verify whether a listing is a China parallel export (GB/T, L6T) or official EU CoC retail."
+    },
+    {
+      "brand": "Zeekr",
+      "model": "Zeekr 009",
+      "wmi": ["L6T"],
+      "powertrain": "BEV",
+      "voltageArchitecture": "800V (108 kWh revisions) / 400V (legacy 140 kWh editions)",
+      "batteryOptions": [
+        {
+          "packKwh": 108.0,
+          "chemistry": "NMC (CATL Qilin)",
+          "ratedRangeCltcKm": "700 to 740"
+        },
+        {
+          "packKwh": 140.0,
+          "chemistry": "NMC (CATL Qilin CTP 3.0)",
+          "ratedRangeCltcKm": "up to 822"
+        }
+      ],
+      "verificationFocus": "Executive MPVs frequently log chauffeur mileage and DC fast charging; verify SOH and claims history."
+    },
+    {
+      "brand": "Zeekr",
+      "model": "Zeekr 9X & Zeekr 8X",
+      "wmi": ["L6T"],
+      "powertrain": "Parallel PHEV",
+      "voltageArchitecture": "900V flagship PHEV platform",
+      "batteryOptions": [
+        {
+          "packKwh": 55.1,
+          "chemistry": "Ternary lithium (CATL Xiaoyao)",
+          "ratedRange": "288 km CLTC / 230 km WLTC"
+        },
+        {
+          "packKwh": 70.0,
+          "chemistry": "Ternary lithium (CATL Xiaoyao)",
+          "ratedRange": "410 km CLTC / 328 km WLTC"
+        }
+      ],
+      "verificationFocus": "2025 Zeekr 9X 70 kWh 6-seat GVW reaches 3,615 to 3,660 kg; verify L-VIN claims, SOH, and C/2025/330 used status before EU shipment."
+    },
+    {
+      "brand": "Geely",
+      "model": "Geely Galaxy E5 / EX5",
+      "wmi": ["L6T", "LB3"],
+      "powertrain": "BEV (GEA architecture)",
+      "batteryOptions": [
+        {
+          "packKwh": 49.52,
+          "chemistry": "LFP (Aegis Short Blade CTB)",
+          "ratedRangeCltcKm": 440
+        },
+        {
+          "packKwh": 60.22,
+          "chemistry": "LFP (Aegis Short Blade CTB)",
+          "ratedRangeCltcKm": 530
+        }
+      ],
+      "verificationFocus": "Separate 49.52 kWh vs 60.22 kWh LFP packs and screen commercial fleet DC wear on parallel exports."
+    },
+    {
+      "brand": "Geely",
+      "model": "Geely Galaxy Starship 7 / EX5 EM-i",
+      "wmi": ["L6T", "LB3"],
+      "powertrain": "Parallel PHEV (NordThor EM-i 1.5L)",
+      "batteryOptions": [
+        {
+          "packKwh": 8.5,
+          "chemistry": "LFP (Aegis Short Blade)",
+          "ratedRangeCltcKm": 55
+        },
+        {
+          "packKwh": 19.09,
+          "chemistry": "LFP (Aegis Short Blade)",
+          "ratedRangeCltcKm": 120
+        }
+      ],
+      "verificationFocus": "High-volume parallel export to West Africa, Middle East, CIS, and Europe; verify 8.5 vs 19.09 kWh pack and China insurance claims."
+    },
+    {
+      "brand": "Geely",
+      "model": "Geely Galaxy L7 (3DHT / EM-i)",
+      "wmi": ["L6T", "LB3"],
+      "powertrain": "PHEV",
+      "batteryOptions": [
+        { "packKwh": 9.11, "chemistry": "LFP", "note": "Base pack" },
+        { "packKwh": 18.4, "chemistry": "LFP", "note": "EM-i / updated long-range pack" },
+        { "packKwh": 18.7, "chemistry": "LFP", "note": "Long-range 3DHT pack" }
+      ],
+      "topicUrl": "https://www.sinoev.net/vin/topics/geely-galaxy-l7-china-vin-check?utm_source=github&utm_campaign=vin_vg2_20261215",
+      "verificationFocus": "Verify exact LFP kWh trim, mainland China accident payouts, and PHEV battery SOH."
+    }
+  ],
+  "carfaxAndCarverticalGap": {
+    "westernRegistries": [
+      "CARFAX Europe covers around 30 European countries plus US and Canada; zero pre-export mainland China insurance claims or BMS battery SOH.",
+      "carVertical covers 37+ European and North American markets; zero pre-export mainland China insurance claims or BMS battery SOH.",
+      "autoDNA covers 26+ European countries plus US and Canada; zero pre-export mainland China insurance claims or BMS battery SOH."
+    ],
+    "sinoevVinTiers": {
+      "basic": "EUR 0 free factory build decoding (model series, battery kWh, chemistry, CLTC range) for 17-character L-VINs",
+      "plus": "EUR 14.99 participating mainland China collision and total-loss claims plus recorded policy dates",
+      "pro": "EUR 19.99 current retail (EUR 24.99 list) adding battery SOH %, charge cycles, fast-charge share, and decay comparison for EVs and PHEVs",
+      "refundGuarantee": "Full cash refund to the original payment method if mainland China claims history cannot be retrieved after a final check"
+    }
+  },
+  "exportCorridorChecks": [
+    {
+      "region": "Europe (Poland, Sweden, Germany)",
+      "focus": "Distinguish China GB/T parallel imports from EU CoC retail and confirm C/2025/330 (>6m AND >6,000 km) vs 18.8% Geely CVD or (EU) 2026/2614 hybrid quotas."
+    },
+    {
+      "region": "Francophone West & North Africa (Cote d'Ivoire, Morocco, Algeria)",
+      "focus": "Verify numero de chassis VIN (17 caracteres commencant par L), historique accidents Chine, and etat batterie SOH on parallel-import Geely Galaxy Starship 7 / EX5 EM-i and Zeekr units."
+    },
+    {
+      "region": "Middle East & Iran (UAE, Jordan, Iran)",
+      "focus": "Screen high ambient-heat battery degradation (SOH % and DC fast-charge ratio) and verify repaired front-end sensor claims before clearing port customs."
+    },
+    {
+      "region": "Caucasus & Central Asia (Azerbaijan, Kazakhstan)",
+      "focus": "Cross-check China first-insurance dates against seller model-year claims and confirm 400V vs 800V hardware revisions on Zeekr 001."
+    }
+  ]
+}
