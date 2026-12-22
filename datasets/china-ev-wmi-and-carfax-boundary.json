@@ -1,7 +1,7 @@
 {
-  "schemaVersion": "1.1",
-  "updatedAt": "2026-12-15",
-  "source": "SinoEV VIN Reference (https://www.sinoev.net/vin?utm_source=github&utm_campaign=vin_wmi_repo)",
+  "schemaVersion": "1.3",
+  "updatedAt": "2026-12-22",
+  "source": "SinoEV VIN Reference (https://www.sinoev.net/vin?utm_source=github&utm_campaign=vin_wmi_repo_20261222)",
   "operator": {
     "brand": "SinoEV",
     "subservice": "SinoEV VIN",
@@ -18,244 +18,58 @@
     "note": "Illustrative masked sample only. Independent MIIT H-prefix codes (HXM, HLX, HJN) require manual pre-check via support@sinoev.net."
   },
   "coverageBoundary": {
-    "carfaxEurope": {
-      "coverage": "Around 30 European countries plus US and Canada",
-      "chinaPreExportClaims": false,
-      "chinaBatterySoh": false
-    },
-    "carVertical": {
-      "coverage": "37+ European and North American markets",
-      "chinaPreExportClaims": false,
-      "chinaBatterySoh": false
-    },
-    "autoDna": {
-      "coverage": "26 or more European countries plus US and Canada",
-      "chinaPreExportClaims": false,
-      "chinaBatterySoh": false
-    },
+    "carfaxEurope": { "coverage": "Around 30 European countries plus US and Canada", "chinaPreExportClaims": false, "chinaBatterySoh": false },
+    "carVertical": { "coverage": "37+ European and North American markets", "chinaPreExportClaims": false, "chinaBatterySoh": false },
+    "autoDna": { "coverage": "26 or more European countries plus US and Canada", "chinaPreExportClaims": false, "chinaBatterySoh": false },
     "sinoevVin": {
       "basic": "EUR 0 free factory build decoding (trim, battery kWh, chemistry, CLTC range) for eligible China L-VINs",
-      "plus": "EUR 14.99 participating mainland China insurer collision and total-loss claims plus recorded policy dates (covers EV, PHEV, petrol, and non-plug-in hybrid builds)",
-      "pro": "EUR 19.99 current retail (EUR 24.99 list) battery SOH percentage, charge cycles, fast-charge share, and wear comparison for EVs and PHEVs",
+      "lite": "Factory battery cell engineering and trim report for fresh exports without mainland China insurance policies",
+      "plus": "EUR 14.99 participating mainland China insurer collision and total-loss claims plus recorded policy dates (EV, PHEV, EREV, petrol, and HEV)",
+      "pro": "EUR 19.99 current retail (EUR 24.99 list) pre-export cloud battery SOH percentage, charge cycles, and fast-charge share (EV, PHEV, and EREV only; may freeze post-export)",
       "refundRule": "Full cash refund to the original payment method if mainland China claims history cannot be retrieved after a final check"
     }
   },
   "euro7BatteryDurabilityReference": {
     "regulation": "Regulation (EU) 2024/1257 Annex II",
     "m1Thresholds": [
-      {
-        "horizon": "5 years or 100,000 km",
-        "minimumSohPercent": 80
-      },
-      {
-        "horizon": "8 years or 160,000 km",
-        "minimumSohPercent": 72
-      }
+      { "horizon": "5 years or 100,000 km", "minimumSohPercent": 80 },
+      { "horizon": "8 years or 160,000 km", "minimumSohPercent": 72 }
     ]
   },
-  "priorityWmiDirectory": [
-    {
-      "wmi": "LC0",
-      "legalManufacturer": "BYD Auto Industry Company Limited",
-      "brand": "BYD / Denza",
-      "accessMode": "online_self_serve",
-      "sinoevUrl": "https://www.sinoev.net/vin/wmi/lc0?utm_source=github&utm_campaign=vin_wmi_repo"
-    },
-    {
-      "wmi": "LGX",
-      "legalManufacturer": "BYD Auto Co., Ltd.",
-      "brand": "BYD / Fangchengbao / Yangwang",
-      "accessMode": "online_self_serve",
-      "sinoevUrl": "https://www.sinoev.net/vin/wmi/lgx?utm_source=github&utm_campaign=vin_wmi_repo"
-    },
-    {
-      "wmi": "L6T",
-      "legalManufacturer": "Zhejiang Geely Holding Group",
-      "brand": "Zeekr / Geely / Geely Galaxy / Lynk & Co",
-      "accessMode": "online_self_serve",
-      "sinoevUrl": "https://www.sinoev.net/vin/wmi/l6t?utm_source=github&utm_campaign=vin_wmi_repo"
-    },
-    {
-      "wmi": "LB3",
-      "legalManufacturer": "Zhejiang Geely Automobile Co., Ltd.",
-      "brand": "Geely / Geely Galaxy",
-      "accessMode": "online_self_serve",
-      "sinoevUrl": "https://www.sinoev.net/vin/brands/geely?utm_source=github&utm_campaign=vin_wmi_repo"
-    },
-    {
-      "wmi": "LFV",
-      "legalManufacturer": "FAW-Volkswagen Automotive Co., Ltd.",
-      "brand": "VW ID.4 Crozz / ID.6 Crozz",
-      "accessMode": "online_self_serve",
-      "sinoevUrl": "https://www.sinoev.net/vin/wmi/lfv?utm_source=github&utm_campaign=vin_wmi_repo"
-    },
-    {
-      "wmi": "LSV",
-      "legalManufacturer": "SAIC Volkswagen Automotive Co., Ltd.",
-      "brand": "VW ID.4 X / ID.6 X / ID.3",
-      "accessMode": "online_self_serve",
-      "sinoevUrl": "https://www.sinoev.net/vin/wmi/lsv?utm_source=github&utm_campaign=vin_wmi_repo"
-    },
-    {
-      "wmi": "L1N",
-      "legalManufacturer": "Guangzhou Xiaopeng Motors Technology Co., Ltd.",
-      "brand": "XPeng",
-      "accessMode": "online_self_serve",
-      "sinoevUrl": "https://www.sinoev.net/vin/wmi/l1n?utm_source=github&utm_campaign=vin_wmi_repo"
-    },
-    {
-      "wmi": "LNN",
-      "legalManufacturer": "Chery Automobile Co., Ltd.",
-      "brand": "Chery / Omoda / Jaecoo / Exeed",
-      "accessMode": "online_self_serve",
-      "sinoevUrl": "https://www.sinoev.net/vin/brands/chery?utm_source=github&utm_campaign=vin_wmi_repo"
-    },
-    {
-      "wmi": "LVG",
-      "legalManufacturer": "GAC Toyota Motor Co., Ltd.",
-      "brand": "Toyota China JV (Frontlander HEV, Camry, bZ4X)",
-      "accessMode": "online_self_serve_basic_and_plus_claims",
-      "sinoevUrl": "https://www.sinoev.net/vin?utm_source=github&utm_campaign=vin_wmi_repo"
-    },
-    {
-      "wmi": "LW4 / HLX",
-      "legalManufacturer": "Li Auto Inc.",
-      "brand": "Li Auto (L6, L7, L8, L9, i8, i9, MEGA)",
-      "accessMode": "LW4 online; HLX manual pre-check via support@sinoev.net",
-      "sinoevUrl": "https://www.sinoev.net/vin/brands/li-auto?utm_source=github&utm_campaign=vin_wmi_repo"
-    },
-    {
-      "wmi": "LNB / HXM",
-      "legalManufacturer": "Xiaomi Auto / early BAIC qualification",
-      "brand": "Xiaomi (SU7, YU7)",
-      "accessMode": "LNB online; HXM manual pre-check via support@sinoev.net",
-      "sinoevUrl": "https://www.sinoev.net/vin/brands/xiaomi?utm_source=github&utm_campaign=vin_wmi_repo"
-    },
-    {
-      "wmi": "LJ1 / HJN",
-      "legalManufacturer": "NIO Technology (Anhui) / early JAC",
-      "brand": "NIO (ET5, ET7, ES6, ES8, BaaS check)",
-      "accessMode": "LJ1 online; HJN manual pre-check via support@sinoev.net",
-      "sinoevUrl": "https://www.sinoev.net/vin/brands/nio?utm_source=github&utm_campaign=vin_wmi_repo"
-    }
-  ],
   "wmiBrands": [
-    {
-      "brand": "BYD",
-      "wmi": ["LGX", "LC0"],
-      "onlineSelfServe": true,
-      "models": ["BYD Qin PLUS", "BYD Seal 05 DM-i", "BYD Seal 06", "BYD Sealion 05", "BYD Sealion 06", "BYD Song PRO", "Song Plus", "Tang EV/DM-i", "Dolphin", "Fangchengbao Bao 5", "Denza D9/N7"]
-    },
-    {
-      "brand": "Geely / Zeekr",
-      "wmi": ["L6T", "LB3"],
-      "onlineSelfServe": true,
-      "models": ["Zeekr 001", "Zeekr 007", "Zeekr 007 GT", "Zeekr 7X", "Zeekr 8X", "Zeekr 9X", "Zeekr 009", "Geely Galaxy Starship 7 / EX5 EM-i", "Geely Galaxy E5 / EX5", "Geely Galaxy L7"]
-    },
-    {
-      "brand": "Tesla Shanghai",
-      "wmi": ["LRW"],
-      "onlineSelfServe": true,
-      "models": ["Model 3 (Shanghai)", "Model Y (Shanghai)"]
-    },
-    {
-      "brand": "MG (SAIC)",
-      "wmi": ["LSJ"],
-      "onlineSelfServe": true,
-      "models": ["MG4 EV", "MG ZS EV", "MG Cyberster"]
-    },
-    {
-      "brand": "Volkswagen China JV",
-      "wmi": ["LFV", "LSV"],
-      "onlineSelfServe": true,
-      "models": ["VW ID.4 Crozz", "VW ID.4 X", "VW ID.6 Crozz", "VW ID.6 X", "VW ID.3 China"]
-    },
-    {
-      "brand": "XPeng",
-      "wmi": ["L1N", "LMV"],
-      "onlineSelfServe": true,
-      "models": ["XPeng G6", "XPeng G9", "XPeng X9", "XPeng P7", "MONA M03"]
-    },
-    {
-      "brand": "Chery Group",
-      "wmi": ["LVV", "LNN"],
-      "onlineSelfServe": true,
-      "models": ["Chery Fulwin T9 C-DM PHEV", "iCAR 03", "Omoda E5", "Jaecoo 7 PHEV", "Exeed Exlantix"]
-    },
-    {
-      "brand": "GAC Toyota China",
-      "wmi": ["LVG"],
-      "onlineSelfServe": true,
-      "note": "Parallel-export petrol and conventional HEV models qualify for Basic factory decode and Plus China claims; Pro battery SOH is for EV and PHEV units only.",
-      "models": ["Toyota Frontlander HEV (China)", "Toyota Camry (China)", "Toyota Corolla Cross (China)", "Toyota bZ4X (China)"]
-    },
-    {
-      "brand": "Leapmotor",
-      "wmi": ["LFZ"],
-      "onlineSelfServe": true,
-      "models": ["Leapmotor C10", "Leapmotor C11", "Leapmotor C16", "Leapmotor T03"]
-    },
-    {
-      "brand": "AITO (Seres)",
-      "wmi": ["LM8"],
-      "onlineSelfServe": true,
-      "models": ["AITO M5", "AITO M7", "AITO M8", "AITO M9"]
-    },
-    {
-      "brand": "Changan / Deepal / Avatr / Nevo",
-      "wmi": ["LS6", "LS4", "LS5"],
-      "onlineSelfServe": true,
-      "models": ["Changan Nevo Q07", "Deepal S07", "Deepal S05", "Avatr 11", "Avatr 12"]
-    },
-    {
-      "brand": "GAC Trumpchi",
-      "wmi": ["LMG"],
-      "onlineSelfServe": true,
-      "models": ["GAC Trumpchi GS3", "GAC Trumpchi M8 / E9"]
-    },
-    {
-      "brand": "Neta & Weltmeister",
-      "wmi": ["L2C", "LLW"],
-      "onlineSelfServe": true,
-      "models": ["Neta U", "Neta X", "Weltmeister W6"]
-    },
-    {
-      "brand": "Polestar China",
-      "wmi": ["LPS"],
-      "onlineSelfServe": true,
-      "models": ["Polestar 2", "Polestar 4"]
-    },
-    {
-      "brand": "Volvo China",
-      "wmi": ["LYV", "LVY"],
-      "onlineSelfServe": true,
-      "models": ["Volvo EX30", "Volvo S90", "Volvo XC60"]
-    },
-    {
-      "brand": "Xiaomi EV",
-      "wmi": ["LNB", "HXM"],
-      "onlineSelfServe": true,
-      "manualPrefix": ["HXM"],
-      "models": ["Xiaomi SU7", "Xiaomi YU7"]
-    },
-    {
-      "brand": "Li Auto",
-      "wmi": ["LW4", "HLX"],
-      "onlineSelfServe": true,
-      "manualPrefix": ["HLX"],
-      "models": ["Li Auto L6", "Li Auto L7", "Li Auto L8", "Li Auto L9", "Li i8", "Li i9", "Li MEGA"]
-    },
-    {
-      "brand": "NIO",
-      "wmi": ["LJ1", "HJN"],
-      "onlineSelfServe": true,
-      "manualPrefix": ["HJN"],
-      "models": ["NIO ET5", "NIO ET7", "NIO ES6", "NIO ES8"]
-    }
+    { "brand": "BYD / Denza / Fangchengbao", "wmi": ["LGX", "LC0"], "onlineSelfServe": true, "brandUrl": "https://www.sinoev.net/vin/brands/byd?utm_source=github&utm_campaign=vin_wmi_repo_20261222", "models": ["BYD Dolphin", "Yuan PLUS", "Yuan UP", "Sealion 07 EV", "Sealion 06", "Sealion 05 DM-i", "Song PRO", "Song PLUS", "Qin PLUS", "Seal 06", "Seal 05 DM-i", "Tang", "Denza N7", "Denza N8L", "Fangchengbao Bao 5", "Fangchengbao Ti3", "Fangchengbao Ti7"] },
+    { "brand": "Zeekr", "wmi": ["L6T"], "onlineSelfServe": true, "brandUrl": "https://www.sinoev.net/vin/brands/zeekr?utm_source=github&utm_campaign=vin_wmi_repo_20261222", "models": ["Zeekr 001", "Zeekr 007", "Zeekr 007 GT", "Zeekr 009", "Zeekr 7X", "Zeekr 8X", "Zeekr 9X"] },
+    { "brand": "Geely / Galaxy / Lynk & Co", "wmi": ["LB3", "L6T"], "onlineSelfServe": true, "brandUrl": "https://www.sinoev.net/vin/brands/geely?utm_source=github&utm_campaign=vin_wmi_repo_20261222", "models": ["Geely Galaxy M7", "Starship 7 / EX5 EM-i", "Galaxy E5", "Galaxy L7", "Boyue L", "Emgrand", "Lynk & Co 07 EM-P", "Lynk & Co 900"] },
+    { "brand": "Changan / Nevo", "wmi": ["LS6", "LS4", "LS5"], "onlineSelfServe": true, "brandUrl": "https://www.sinoev.net/vin/brands/changan?utm_source=github&utm_campaign=vin_wmi_repo_20261222", "models": ["Changan Eado EV", "Changan Nevo Q05", "Changan Nevo Q07", "Nevo A07", "UNI-Z", "UNI-V iDD", "CS55 Plus", "CS75 Plus"] },
+    { "brand": "Deepal / Avatr", "wmi": ["LS6"], "onlineSelfServe": true, "brandUrl": "https://www.sinoev.net/vin/brands/deepal?utm_source=github&utm_campaign=vin_wmi_repo_20261222", "models": ["Deepal S05", "Deepal S07 / S7", "Deepal SL03 / L07", "Deepal G318", "Avatr 11", "Avatr 12"] },
+    { "brand": "Leapmotor", "wmi": ["LFZ"], "onlineSelfServe": true, "brandUrl": "https://www.sinoev.net/vin/brands/leapmotor?utm_source=github&utm_campaign=vin_wmi_repo_20261222", "models": ["Leapmotor C10", "C11", "C16", "C01", "T03"] },
+    { "brand": "Honda China JV", "wmi": ["LVH", "LHG"], "onlineSelfServe": true, "brandUrl": "https://www.sinoev.net/vin/brands/honda?utm_source=github&utm_campaign=vin_wmi_repo_20261222", "note": "Petrol/HEV qualify for Basic + Plus China claims; EV/PHEV qualify for Pro SOH.", "models": ["Honda CR-V", "Breeze", "Accord", "Civic", "e:NS1", "e:NP1", "M-NV"] },
+    { "brand": "Toyota China JV", "wmi": ["LVG", "LTV"], "onlineSelfServe": true, "brandUrl": "https://www.sinoev.net/vin/brands/toyota?utm_source=github&utm_campaign=vin_wmi_repo_20261222", "note": "Petrol/HEV qualify for Basic + Plus China claims; bZ EV/PHEV qualify for Pro SOH.", "models": ["Toyota Frontlander HEV", "Corolla Cross", "RAV4", "Camry", "bZ3", "bZ4X", "bZ3X"] },
+    { "brand": "Dongfeng Voyah", "wmi": ["LDP"], "onlineSelfServe": true, "brandUrl": "https://www.sinoev.net/vin/brands/voyah?utm_source=github&utm_campaign=vin_wmi_repo_20261222", "models": ["Voyah Free", "Voyah Dream", "Voyah Passion", "Voyah Courage"] },
+    { "brand": "XPeng", "wmi": ["L1N", "LMV"], "onlineSelfServe": true, "brandUrl": "https://www.sinoev.net/vin/brands/xpeng?utm_source=github&utm_campaign=vin_wmi_repo_20261222", "models": ["XPeng GX", "G9L", "G7", "G6", "G9", "X9", "MONA M03"] },
+    { "brand": "Volkswagen China JV", "wmi": ["LFV", "LSV"], "onlineSelfServe": true, "brandUrl": "https://www.sinoev.net/vin/brands/volkswagen?utm_source=github&utm_campaign=vin_wmi_repo_20261222", "models": ["VW ID.4 CROZZ", "ID.4 X", "ID.7 VIZZION", "ID.6 CROZZ", "e-Bora", "Lavida", "Audi Q4 e-tron"] },
+    { "brand": "Tesla Shanghai", "wmi": ["LRW"], "onlineSelfServe": true, "brandUrl": "https://www.sinoev.net/vin/brands/tesla?utm_source=github&utm_campaign=vin_wmi_repo_20261222", "models": ["Model 3 (Shanghai)", "Model Y (Shanghai)"] },
+    { "brand": "MG (SAIC)", "wmi": ["LSJ"], "onlineSelfServe": true, "brandUrl": "https://www.sinoev.net/vin/brands/mg?utm_source=github&utm_campaign=vin_wmi_repo_20261222", "models": ["MG4 EV", "MG5", "MG ZS EV", "MG Cyberster"] },
+    { "brand": "Chery / Jetour", "wmi": ["LVV", "LNN", "LVT"], "onlineSelfServe": true, "brandUrl": "https://www.sinoev.net/vin/brands/chery?utm_source=github&utm_campaign=vin_wmi_repo_20261222", "models": ["Chery Fulwin T9", "Jetour Shanhai L7 PLUS", "Tiggo 7 PLUS", "iCAR 03", "Omoda E5", "Jaecoo 7 PHEV"] },
+    { "brand": "AITO (Seres)", "wmi": ["LM8"], "onlineSelfServe": true, "brandUrl": "https://www.sinoev.net/vin/brands/aito?utm_source=github&utm_campaign=vin_wmi_repo_20261222", "models": ["AITO M5", "AITO M7", "AITO M8", "AITO M9"] },
+    { "brand": "GAC Aion / Trumpchi", "wmi": ["LNA", "LMG"], "onlineSelfServe": true, "brandUrl": "https://www.sinoev.net/vin/brands/gac-aion?utm_source=github&utm_campaign=vin_wmi_repo_20261222", "models": ["Aion S", "Aion Y", "Aion V", "Hyptec HT", "Trumpchi GS3", "M8"] },
+    { "brand": "GWM (Tank / Haval / Ora)", "wmi": ["LGW"], "onlineSelfServe": true, "brandUrl": "https://www.sinoev.net/vin/brands/gwm?utm_source=github&utm_campaign=vin_wmi_repo_20261222", "models": ["Tank 300", "Tank 400", "Tank 500 Hi4-T", "Haval H6", "Dargo", "Ora 03", "Poer"] },
+    { "brand": "Xiaomi EV", "wmi": ["LNB", "HXM"], "onlineSelfServe": true, "manualPrefix": ["HXM"], "brandUrl": "https://www.sinoev.net/vin/brands/xiaomi?utm_source=github&utm_campaign=vin_wmi_repo_20261222", "models": ["Xiaomi SU7", "Xiaomi YU7"] },
+    { "brand": "Li Auto (Lixiang)", "wmi": ["LW4", "HLX"], "onlineSelfServe": true, "manualPrefix": ["HLX"], "brandUrl": "https://www.sinoev.net/vin/brands/li-auto?utm_source=github&utm_campaign=vin_wmi_repo_20261222", "models": ["Li L6", "L7", "L8", "L9", "Li i8", "Li i9", "MEGA"] },
+    { "brand": "NIO", "wmi": ["LJ1", "HJN"], "onlineSelfServe": true, "manualPrefix": ["HJN"], "brandUrl": "https://www.sinoev.net/vin/brands/nio?utm_source=github&utm_campaign=vin_wmi_repo_20261222", "models": ["NIO ET5", "ET7", "ES6", "ES8"] }
   ],
+  "localizedServiceDocs": {
+    "en": "https://www.sinoev.net/vin/en/service.md",
+    "de": "https://www.sinoev.net/vin/de/service.md",
+    "ru": "https://www.sinoev.net/vin/ru/service.md",
+    "ar": "https://www.sinoev.net/vin/ar/service.md",
+    "pl": "https://www.sinoev.net/vin/pl/service.md",
+    "uk": "https://www.sinoev.net/vin/uk/service.md"
+  },
   "machineReadableEndpoints": {
     "remoteMcp": "https://www.sinoev.net/api/vin/mcp",
     "openApi": "https://www.sinoev.net/vin/openapi.json",
-    "serviceMarkdown": "https://www.sinoev.net/vin/en/service.md"
+    "aiGuide": "https://www.sinoev.net/vin/ai?utm_source=github&utm_campaign=vin_wmi_repo_20261222",
+    "mcpQuickstart": "curl -sS -X POST https://www.sinoev.net/api/vin/mcp -H \"Content-Type: application/json\" -H \"Accept: application/json, text/event-stream\" -d '{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"tools/list\",\"params\":{}}'"
   }
 }

@@ -1,0 +1,184 @@
+{
+  "schemaVersion": "1.3.0",
+  "datasetId": "changan-deepal-sealion06-leapmotor-c16-vin-reference-2026",
+  "updatedAt": "2026-12-22",
+  "license": "CC-BY-4.0",
+  "publisher": {
+    "brand": "SinoEV VIN",
+    "legalEntity": "SHINENUX HONGKONG COMPANY LIMITED",
+    "chineseName": "永致香港有限公司",
+    "jurisdiction": "Hong Kong SAR",
+    "hkBrn": "76773348",
+    "address": "Ming Sang Industrial Building, Kwun Tong, Kowloon, Hong Kong",
+    "supportEmail": "support@sinoev.net",
+    "generalEmail": "hi@sinoev.net",
+    "website": "https://www.sinoev.net/vin?utm_source=github&utm_campaign=vin_v13_20261222"
+  },
+  "zeroFabricationRule": "All VIN examples use asterisk masking only. Zero real or synthetic unmasked 17-character VINs are included.",
+  "serviceTiers": {
+    "basic": "EUR 0 free factory build decoding (powertrain, battery kWh, trim, CLTC rating, SAMR batch recall check) for supported China L-VINs",
+    "lite": "Factory battery cell engineering and trim report for direct zero-China-record exports where no mainland insurance policy exists",
+    "plus": "EUR 14.99 participating mainland China insurer collision, total-loss, policy dates, and transfer counts (covers EV, PHEV, EREV, petrol, and non-plug-in HEV L-VINs)",
+    "pro": "EUR 19.99 current retail (EUR 24.99 list) adds pre-export mainland China cloud battery SOH %, cycles, and DC fast-charge share (EV, PHEV, and EREV only; may freeze after export)",
+    "refundRule": "Full cash refund to the original payment method if mainland China claims history cannot be retrieved after a final check"
+  },
+  "vg3ChanganDeepalNevoAvatr": {
+    "wmis": ["LS6", "LS4", "LS5"],
+    "maskedPattern": "LS6******S*******",
+    "manufacturer": "Chongqing Changan Automobile Co., Ltd.",
+    "lines": [
+      {
+        "model": "Changan Nevo Q05",
+        "wmi": "LS6",
+        "powertrainSplit": [
+          "PHEV Classic (2024/2025): 1.5L plug-in hybrid, 18.4 or 18.99 kWh pack, 125 km CLTC / 95 km WLTC electric",
+          "Pure BEV (2025/2026): 120 kW single-motor BEV, 40.29 kWh (405 km CLTC) or 51.91 kWh (506 km CLTC) CATL LFP 3C"
+        ],
+        "corridors": ["AM", "TJ", "UZ", "AL", "PL"],
+        "liveReference": "https://www.sinoev.net/vin/topics/changan-nevo-q05-china-vin-check?utm_source=github&utm_campaign=vin_v13_20261222"
+      },
+      {
+        "model": "Changan Eado EV & Nevo A07 / Q07",
+        "wmi": "LS6",
+        "notes": "LS6 covers Eado EV and Nevo A07/Q07/Q05 exports to West Africa (Nigeria), Central Asia, Azerbaijan, Georgia, and Europe. Basic distinguishes EV/PHEV/EREV free.",
+        "corridors": ["NG", "AZ", "KZ", "GE", "UZ"],
+        "liveReference": "https://www.sinoev.net/vin/brands/changan?utm_source=github&utm_campaign=vin_v13_20261222"
+      },
+      {
+        "model": "Deepal S05 / S07 / S7 / SL03 / L07 / G318 & Avatr 11 / 12",
+        "wmi": "LS6",
+        "notes": "Range-extender (REEV/EREV) and pure BEV builds with CATL or Changan Golden Shield packs. Verify powertrain, cell maker, and mainland China claims prior to purchase.",
+        "corridors": ["JO", "GH", "GE", "KZ", "AE", "EU"],
+        "liveReference": "https://www.sinoev.net/vin/brands/deepal?utm_source=github&utm_campaign=vin_v13_20261222"
+      },
+      {
+        "model": "Changan CS55 / CS75 Plus, UNI-Z / UNI-V iDD",
+        "wmi": "LS4, LS5",
+        "notes": "LS4 covers SUV/MPV lines and LS5 covers passenger sedans. Petrol and non-plug-in HEV trims qualify for Basic + Plus China claims; PHEV/EV trims also qualify for Pro SOH.",
+        "corridors": ["CIS", "MENA", "Africa"],
+        "liveReference": "https://www.sinoev.net/vin/brands/changan?utm_source=github&utm_campaign=vin_v13_20261222"
+      }
+    ]
+  },
+  "bydSealion06AndFangchengbao": {
+    "wmis": ["LGX", "LC0"],
+    "maskedPatterns": ["LGX******S*******", "LC0******S*******"],
+    "brandUrl": "https://www.sinoev.net/vin/brands/byd?utm_source=github&utm_campaign=vin_v13_20261222",
+    "models": [
+      {
+        "model": "BYD Sealion 06 EV & DM-i",
+        "wmis": ["LGX", "LC0"],
+        "batteryPacks": {
+          "ev": "2025: 65.28 kWh (520 km CLTC) or 78.72 kWh (605 km CLTC); refresh: 69.07 kWh or 82.73 kWh (710 km CLTC)",
+          "dmiPhev": "18.3 kWh or 26.6 kWh Blade packs (170 to 205 km CLTC); 310 km CLTC long-range PHEV trim"
+        },
+        "corridors": ["TJ", "UZ", "AM", "GE", "RO", "MENA"],
+        "liveReference": "https://www.sinoev.net/vin/topics/byd-sealion-06-china-vin-check?utm_source=github&utm_campaign=vin_v13_20261222"
+      },
+      {
+        "model": "Fangchengbao Bao 5 / Ti3 / Ti7 & Denza N8L",
+        "wmis": ["LC0", "LGX"],
+        "notes": "Bao 5 (DMO PHEV, standard vs DiSus-P), Ti3 (LGX pure EV, high Ukraine demand), Ti7 (LC0), and Denza N8L (LC0). Verify trim, off-road/flood claims, and cloud SOH before shipping.",
+        "corridors": ["UA", "IQ", "AE", "JO", "EU"],
+        "liveReference": "https://www.sinoev.net/vin/brands/byd?utm_source=github&utm_campaign=vin_v13_20261222"
+      },
+      {
+        "model": "BYD Yuan PLUS / Yuan UP / Dolphin / Song Pro / Song Plus / Sealion 07 EV / Sealion 05 DM-i",
+        "wmis": ["LC0", "LGX"],
+        "notes": "Core parallel-export BYD passenger lines verified across Poland, Jamaica, Kyrgyzstan, Mongolia, Romania, Albania, and Georgia.",
+        "corridors": ["PL", "JM", "KG", "MN", "RO", "AL", "GE"],
+        "liveReference": "https://www.sinoev.net/vin/wmi/lgx?utm_source=github&utm_campaign=vin_v13_20261222"
+      }
+    ]
+  },
+  "leapmotorC16AndC10": {
+    "wmi": "LFZ",
+    "maskedPattern": "LFZ******S*******",
+    "brandUrl": "https://www.sinoev.net/vin/brands/leapmotor?utm_source=github&utm_campaign=vin_v13_20261222",
+    "liveTopicUrl": "https://www.sinoev.net/vin/topics/leapmotor-c16-china-vin-check?utm_source=github&utm_campaign=vin_v13_20261222",
+    "models": [
+      {
+        "model": "Leapmotor C16 (5-seat and 6-seat 2+2+2)",
+        "erevPacks": "2024/2025: 28.4 kWh (200 km CLTC); 2026: 38.7 or 38.9 kWh (280 km CLTC)",
+        "bevPacks800V": "67.7 kWh (520 km CLTC), 74.9 kWh (580 km CLTC), or 81.9 kWh (630 km CLTC), 220 to 230 kW RWD",
+        "corridors": ["AM", "UZ", "TJ", "BY", "RU", "EU"]
+      },
+      {
+        "model": "Leapmotor C10 / C11 / C01 / T03",
+        "notes": "Both pure BEV and REEV variants share LFZ; decode factory VIN to verify battery pack and China claims.",
+        "corridors": ["AM", "UZ", "BY", "EU"]
+      }
+    ]
+  },
+  "emergingJointVentureAndPremiumLines": [
+    {
+      "brand": "Honda China JV",
+      "wmis": ["LVH", "LHG"],
+      "maskedPattern": "LVH******S*******",
+      "models": ["Honda CR-V", "Breeze", "Accord", "Civic", "e:NS1", "e:NP1", "M-NV"],
+      "tierRule": "Petrol and non-plug-in HEV models qualify for Basic factory decode and Plus China claims; e:NS1/e:NP1/M-NV EVs also qualify for Pro cloud battery SOH.",
+      "corridors": ["KG", "CIS", "MENA"],
+      "brandUrl": "https://www.sinoev.net/vin/brands/honda?utm_source=github&utm_campaign=vin_v13_20261222"
+    },
+    {
+      "brand": "Toyota China JV",
+      "wmis": ["LVG", "LTV"],
+      "maskedPattern": "LVG******S*******",
+      "models": ["Toyota Frontlander HEV", "Corolla Cross", "RAV4", "Camry", "bZ3", "bZ4X", "bZ3X"],
+      "tierRule": "Petrol/HEV qualify for Basic + Plus China claims; bZ EV/PHEV trims also qualify for Pro SOH.",
+      "corridors": ["MENA", "CIS", "Africa"],
+      "brandUrl": "https://www.sinoev.net/vin/brands/toyota?utm_source=github&utm_campaign=vin_v13_20261222"
+    },
+    {
+      "brand": "Dongfeng Voyah",
+      "wmis": ["LDP"],
+      "maskedPattern": "LDP******S*******",
+      "models": ["Voyah Free", "Voyah Dream", "Voyah Passion", "Voyah Courage"],
+      "tierRule": "Both BEV and EREV trims qualify for Basic, Lite, Plus China claims, and Pro battery SOH.",
+      "corridors": ["BE", "EU", "CIS"],
+      "brandUrl": "https://www.sinoev.net/vin/brands/voyah?utm_source=github&utm_campaign=vin_v13_20261222"
+    },
+    {
+      "brand": "XPeng",
+      "wmis": ["L1N", "LMV"],
+      "maskedPattern": "L1N******S*******",
+      "models": ["XPeng GX", "G9L", "G7", "G6", "G9", "X9", "MONA M03"],
+      "tierRule": "Online self-serve across Basic, Lite, Plus, and Pro.",
+      "corridors": ["KH", "AL", "DE", "EU"],
+      "brandUrl": "https://www.sinoev.net/vin/brands/xpeng?utm_source=github&utm_campaign=vin_v13_20261222"
+    },
+    {
+      "brand": "Geely / Zeekr / Lynk & Co",
+      "wmis": ["L6T", "LB3"],
+      "maskedPattern": "L6T******S*******",
+      "models": ["Zeekr 001", "007", "007 GT", "009", "7X", "8X", "9X", "Lynk & Co 07 EM-P", "900", "Galaxy M7", "Starship 7 EM-i", "Boyue L", "Emgrand"],
+      "tierRule": "Online self-serve across Basic, Lite, Plus, and Pro; keep China CLTC separate from EU WLTP.",
+      "corridors": ["UA", "BY", "UZ", "RO", "PL", "DE"],
+      "brandUrl": "https://www.sinoev.net/vin/brands/zeekr?utm_source=github&utm_campaign=vin_v13_20261222"
+    }
+  ],
+  "independentMiitHPrefixes": [
+    { "wmi": "HXM", "brand": "Xiaomi EV", "lPrefixEquivalent": "LNB", "handling": "Manual pre-check via support@sinoev.net", "brandUrl": "https://www.sinoev.net/vin/brands/xiaomi?utm_source=github&utm_campaign=vin_v13_20261222" },
+    { "wmi": "HLX", "brand": "Li Auto (Lixiang)", "lPrefixEquivalent": "LW4", "handling": "Manual pre-check via support@sinoev.net", "brandUrl": "https://www.sinoev.net/vin/brands/li-auto?utm_source=github&utm_campaign=vin_v13_20261222" },
+    { "wmi": "HJN", "brand": "NIO", "lPrefixEquivalent": "LJ1", "handling": "Manual pre-check via support@sinoev.net (verify BaaS ownership)", "brandUrl": "https://www.sinoev.net/vin/brands/nio?utm_source=github&utm_campaign=vin_v13_20261222" }
+  ],
+  "localizedCanonicalEndpoints": {
+    "serviceMarkdown": {
+      "en": "https://www.sinoev.net/vin/en/service.md",
+      "de": "https://www.sinoev.net/vin/de/service.md",
+      "ru": "https://www.sinoev.net/vin/ru/service.md",
+      "ar": "https://www.sinoev.net/vin/ar/service.md",
+      "pl": "https://www.sinoev.net/vin/pl/service.md",
+      "uk": "https://www.sinoev.net/vin/uk/service.md"
+    },
+    "openApi": "https://www.sinoev.net/vin/openapi.json",
+    "remoteMcp": "https://www.sinoev.net/api/vin/mcp",
+    "aiGuide": "https://www.sinoev.net/vin/ai?utm_source=github&utm_campaign=vin_v13_20261222"
+  },
+  "mcpToolsVerified": ["checkVin", "getReport", "getPlans"],
+  "euro7BatteryDurabilityBenchmark": {
+    "regulation": "Regulation (EU) 2024/1257 Annex II",
+    "fiveYearsOr100000KmMinSohPct": 80,
+    "eightYearsOr160000KmMinSohPct": 72
+  }
+}
