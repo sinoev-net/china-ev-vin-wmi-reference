@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "1.0.0",
+  "datasetId": "zeekr-7x-9x-deepal-s05-sealion06-ice-hybrid-vin-2026",
+  "updatedAt": "2026-12-27",
+  "license": "CC-BY-4.0",
+  "publisher": {
+    "brand": "SinoEV VIN",
+    "parentBrand": "SinoEV",
+    "legalEntity": "SHINENUX HONGKONG COMPANY LIMITED",
+    "chineseName": "永致香港有限公司",
+    "jurisdiction": "Hong Kong SAR",
+    "hongKongBrn": "76773348",
+    "address": "Ming Sang Industrial Building, Kwun Tong, Kowloon, Hong Kong",
+    "supportEmail": "support@sinoev.net",
+    "website": "https://www.sinoev.net/vin?utm_source=github&utm_campaign=vin_focus_20261227"
+  },
+  "zeroFabricationRule": "Illustrative masked VIN patterns only (asterisk masking). Zero fabricated or unmasked 17-character VINs are included.",
+  "serviceTiers": {
+    "basic": "Free factory build decoding (model year, trim, powertrain, battery kWh, chemistry, SAMR batch recall eligibility) for supported 17-character China L-VINs",
+    "plus": "Participating mainland China insurer collision, flood, total-loss claims, compulsory insurance dates, and domestic transfer counts (applies to EV, PHEV, EREV, petrol ICE, and non-plug-in HEV L-VINs)",
+    "pro": "Pre-export mainland China cloud battery SOH %, charging cycles, and DC fast-charge share where recorded, paired with China claims (applies strictly to EV, PHEV, and EREV packs; may stop updating after export)",
+    "refundPolicy": "Full cash refund to original payment method if mainland China claims history cannot be retrieved after final check"
+  },
+  "demandFocusedVehicles": [
+    {
+      "model": "Deepal S05 (Changan Shenlan)",
+      "wmi": ["LS6"],
+      "maskedPattern": "LS6******S*******",
+      "powertrains": ["BEV", "REEV (EREV)"],
+      "eligiblePlans": ["Basic", "Plus", "Pro"],
+      "verificationFocus": "Confirm REEV range-extender vs pure EV powertrain, CATL or Changan battery cell maker, pack kWh, China insurance claims, and pre-export cloud SOH.",
+      "buyerMarketsObserved": ["KH", "GB", "EG"],
+      "referenceUrl": "https://www.sinoev.net/vin/topics/deepal-s07-s05-china-vin-check?utm_source=github&utm_campaign=vin_focus_20261227",
+      "brandUrl": "https://www.sinoev.net/vin/brands/deepal?utm_source=github&utm_campaign=vin_focus_20261227"
+    },
+    {
+      "model": "Zeekr 7X (China 2025/2026 vs Official EU)",
+      "wmi": ["L6T"],
+      "maskedPattern": "L6T******S*******",
+      "powertrains": ["BEV"],
+      "eligiblePlans": ["Basic", "Plus", "Pro"],
+      "chinaBatteryOptions": [
+        "75 kWh LFP Golden Brick",
+        "85 kWh LFP (later China rollout)",
+        "100 / 103 kWh CATL Qilin NMC"
+      ],
+      "chinaVsEuNotes": "China 2026 trims list 605 to 802 km CLTC, 370 kW RWD or 585 kW AWD, 4,825 mm length, 2,925 mm wheelbase, and GB/T port. Official EU Zeekr 7X lists 75/100 kWh (482/627/545 km WLTP), 335/500 kW, 4,800 mm length, 2,900 mm wheelbase, EU WVTA CoC, and native CCS2. Never compare CLTC directly to WLTP.",
+      "euCustomsNote": "Qualifying used China-origin BEV (>6 months permanent registration AND >6,000 km per C/2025/330) avoids 18.8% Geely Group CVD above 10% MFN under (EU) 2024/2754.",
+      "buyerMarketsObserved": ["SE", "UA"],
+      "referenceUrl": "https://www.sinoev.net/vin/topics/zeekr-7x-china-vin-check?utm_source=github&utm_campaign=vin_focus_20261227",
+      "brandUrl": "https://www.sinoev.net/vin/brands/zeekr?utm_source=github&utm_campaign=vin_focus_20261227"
+    },
+    {
+      "model": "Zeekr 9X (Parallel PHEV Flagship)",
+      "wmi": ["L6T"],
+      "maskedPattern": "L6T******S*******",
+      "powertrains": ["PHEV"],
+      "eligiblePlans": ["Basic", "Plus", "Pro"],
+      "batteryAndTrimOptions": [
+        "Max / Ultra 55.1 kWh CATL Freevoy NMC (288 km CLTC / 230 km WLTC; 660 kW dual-motor + 2.0T)",
+        "Ultra / Hyper 70 kWh CATL Freevoy NMC 900V (up to 410 km CLTC / 328 km WLTC on 2026 Max 70 kWh; 660 kW dual-motor Ultra or 1,030 kW tri-motor Hyper)"
+      ],
+      "euWeightAndCustomsNote": "Recorded 2025 70 kWh six-seat trims list 3,045 to 3,150 kg curb mass and 3,615 to 3,660 kg gross vehicle mass, exceeding the 3,500 kg EU Category B driving licence limit under Directive 2006/126/EC. Qualifying used PHEV (>6 months and >6,000 km) clears under CN 8703 60 90; <=6,000 km falls into (EU) 2026/2614 new-hybrid safeguard quota.",
+      "buyerMarketsObserved": ["PL"],
+      "referenceUrl": "https://www.sinoev.net/vin/topics/zeekr-9x-china-vin-check?utm_source=github&utm_campaign=vin_focus_20261227",
+      "brandUrl": "https://www.sinoev.net/vin/brands/zeekr?utm_source=github&utm_campaign=vin_focus_20261227"
+    },
+    {
+      "model": "BYD Sealion 06 (EV & DM-i PHEV)",
+      "wmi": ["LGX", "LC0"],
+      "maskedPattern": "LGX******S*******",
+      "powertrains": ["BEV", "PHEV (DM-i)"],
+      "eligiblePlans": ["Basic", "Plus", "Pro"],
+      "batteryOptions": {
+        "ev": "2025: 65.28 kWh (520 km CLTC) or 78.72 kWh (605 km CLTC); refresh: 69.07 kWh or 82.73 kWh (710 km CLTC)",
+        "dmi": "18.3 or 26.6 kWh Blade LFP (170 to 205 km CLTC); 310 km CLTC long-range PHEV trim"
+      },
+      "buyerMarketsObserved": ["UA"],
+      "referenceUrl": "https://www.sinoev.net/vin/topics/byd-sealion-06-china-vin-check?utm_source=github&utm_campaign=vin_focus_20261227",
+      "brandUrl": "https://www.sinoev.net/vin/brands/byd?utm_source=github&utm_campaign=vin_focus_20261227"
+    }
+  ],
+  "nonBevParallelExportSpillover": [
+    {
+      "model": "Geely Boyue L (ICE Petrol)",
+      "wmi": ["LB3", "L6T"],
+      "maskedPattern": "LB3******S*******",
+      "powertrain": "ICE (1.5T / 2.0T petrol)",
+      "eligiblePlans": ["Basic", "Plus"],
+      "proSohApplicable": false,
+      "note": "Eligible for free factory decoding and mainland China collision, flood, and total-loss claims (Plus). Pro EV battery SOH is not applicable to ICE vehicles.",
+      "referenceUrl": "https://www.sinoev.net/vin/topics/china-ice-hybrid-parallel-export-vin-check?utm_source=github&utm_campaign=vin_focus_20261227"
+    },
+    {
+      "model": "Toyota Levin HEV (GAC Toyota)",
+      "wmi": ["LVG"],
+      "maskedPattern": "LVG******S*******",
+      "powertrain": "HEV (1.8L non-plug-in Dual-Engine hybrid)",
+      "eligiblePlans": ["Basic", "Plus"],
+      "proSohApplicable": false,
+      "note": "Eligible for free factory decoding and mainland China claims (Plus). Pro cloud EV battery SOH applies only to plug-in traction packs (EV, PHEV, EREV), not non-plug-in HEV.",
+      "referenceUrl": "https://www.sinoev.net/vin/topics/china-ice-hybrid-parallel-export-vin-check?utm_source=github&utm_campaign=vin_focus_20261227"
+    },
+    {
+      "model": "Changan UNI-K iDD (PHEV)",
+      "wmi": ["LS5", "LS4"],
+      "maskedPattern": "LS5******S*******",
+      "powertrain": "PHEV (1.5T Blue Whale iDD)",
+      "batteryOptions": [
+        "30.74 kWh LFP (early 2022 builds, ~130 km NEDC)",
+        "28.39 kWh LFP (2023 to 2024+ refresh, ~135 km NEDC)"
+      ],
+      "eligiblePlans": ["Basic", "Plus", "Pro"],
+      "proSohApplicable": true,
+      "note": "Because UNI-K iDD is a plug-in hybrid (PHEV), it qualifies for Basic, Plus China claims, and Pro cloud battery SOH where recorded.",
+      "referenceUrl": "https://www.sinoev.net/vin/topics/china-ice-hybrid-parallel-export-vin-check?utm_source=github&utm_campaign=vin_focus_20261227"
+    }
+  ],
+  "scopeBoundary": {
+    "coveredPrefix": "17-character China-built L-prefix VINs (^L[A-HJ-NPR-Z0-9]{16}$)",
+    "notCoveredWmis": ["JHM", "JT", "1HG", "5TD", "WVW", "YV1"],
+    "regionalRegistryGap": "Carfax, carVertical, autoDNA, and Polish CEPiK do not access domestic mainland China insurance claim databases or pre-export Chinese cloud BMS telemetry.",
+    "endpoints": {
+      "remoteMcp": "https://www.sinoev.net/api/vin/mcp",
+      "openApi": "https://www.sinoev.net/vin/openapi.json",
+      "serviceMarkdown": "https://www.sinoev.net/vin/en/service.md"
+    }
+  }
+}
