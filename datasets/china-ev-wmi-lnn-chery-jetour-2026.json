@@ -1,0 +1,26 @@
+{
+  "version": "1.7.0",
+  "addedAt": "2026-12-27",
+  "maintainer": "SHINENUX HONGKONG COMPANY LIMITED (SinoEV)",
+  "notes": "Post-v1.4 verified additive WMI record backed by live production precheck demand (kept separate from frozen v1.4 46-code SDK artifacts).",
+  "entry": {
+    "wmi": "LNN",
+    "brand": "Chery Jetour",
+    "manufacturer": "Chery Automobile Co., Ltd.",
+    "prefixFamily": "L",
+    "onlineSelfServe": true,
+    "brandSlug": "chery",
+    "wmiSlug": "lnn",
+    "observedModels": [
+      "Chery Fulwin T9 (PHEV, 19 kWh Gotion High-Tech Ternary 1P96S)",
+      "Chery Fulwin A8L (PHEV, 18.67 kWh Gotion High-Tech LFP 1P112S)",
+      "Jetour Shanhai L7 Plus (PHEV, SQRH4J15 1.5L DHT)"
+    ],
+    "referenceUrls": {
+      "wmiPage": "https://www.sinoev.net/vin/wmi/lnn?utm_source=github&utm_campaign=wmi_lnn_v17",
+      "brandPage": "https://www.sinoev.net/vin/brands/chery?utm_source=github&utm_campaign=wmi_lnn_v17",
+      "lVinGuide": "https://www.sinoev.net/vin/topics/china-17-digit-vin-starting-with-l-decode?utm_source=github&utm_campaign=wmi_lnn_v17",
+      "autodnaGuide": "https://www.sinoev.net/vin/topics/autodna-chinese-ev-alternative?utm_source=github&utm_campaign=wmi_lnn_v17"
+    }
+  }
+}
