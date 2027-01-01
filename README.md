@@ -1,6 +1,8 @@
-# China EV L-VIN, H-Prefix WMI & Pre-Export History Reference (35 L-WMIs + 16 H-Prefix WMIs, v1.5, 2026)
+# China EV L-VIN, H-Prefix WMI & Pre-Export History Reference (36 L-WMIs + 16 H-Prefix WMIs, v1.6, 2027)
 
 China-built electric vehicles, plug-in hybrids, and parallel-export ICE/hybrid models use a 17-character ISO 3779 VIN starting with `L` (`LA` to `LZ`, `L0` to `L9`), plus 16 newer China MIIT `H`-prefix codes (`HVW`, `HXM`, `HLX`, `HJN`, and others now supported live online). European and North American registries such as CARFAX Europe, carVertical, and autoDNA do not query participating mainland Chinese domestic insurers or factory battery SOH logs before export.
+
+**v1.6 Update (`2027-01-01`)**: Synced **36 China L-WMI decoder pages** (added `LMX` Dongfeng Liuzhou Motor / Forthing alongside `LNN`, `LFM`, `LVP`, `LJD`), **16 live MIIT H-prefix WMI codes**, **3 SAMR brand recall hubs** (`BYD`, `Zeekr`, `Geely`), **Plus odometer rollback verification**, and **42 live topic guides** with native `EN / RU / PL / AR / UK` markdown guides.
 
 **v1.5 Update (`2026-12-31`)**: Synced **35 live China L-WMI decoder pages** (including `LNN`, `LFM`, `LVP`, `LJD`), **16 live MIIT H-prefix WMI codes**, **Plus odometer rollback verification**, and **34 live topic guides** with native `AR / UK / RU / PL` markdown guides.
 
@@ -103,3 +105,11 @@ curl -sS -X POST https://www.sinoev.net/api/vin/mcp \
 * Operator: **SinoEV** (`https://www.sinoev.net`), `SHINENUX HONGKONG COMPANY LIMITED (永致香港有限公司)` (Hong Kong BRN `76773348`, Ming Sang Industrial Building, Kwun Tong, Kowloon, Hong Kong).
 * General & support: `hi@sinoev.net` / `support@sinoev.net` / `+852 6495 3251`.
 * OpenAPI 3.1: `https://www.sinoev.net/vin/openapi.json` | Localized `service.md`: `https://www.sinoev.net/vin/{en,de,ru,ar,pl,uk}/service.md`.
+
+## v1.6 Guides & SAMR Recall Hubs (2027-01-01)
+
+- [EN v1.6 Guide: SAMR Recall Hubs, New Models & LMX Forthing](guides/china-vin-2027-samr-recalls-and-new-models-2027-01-01-en.md)
+- [RU v1.6 Guide: SAMR Recall Hubs, New Models & LMX Forthing](guides/china-vin-2027-samr-recalls-and-new-models-2027-01-01-ru.md)
+- [PL v1.6 Guide: SAMR Recall Hubs, New Models & LMX Forthing](guides/china-vin-2027-samr-recalls-and-new-models-2027-01-01-pl.md)
+- [BYD SAMR Recalls](https://www.sinoev.net/vin/brands/byd/recalls?utm_source=github&utm_campaign=wmi_v16_readme) | [Zeekr SAMR Recalls](https://www.sinoev.net/vin/brands/zeekr/recalls?utm_source=github&utm_campaign=wmi_v16_readme) | [Geely SAMR Recalls](https://www.sinoev.net/vin/brands/geely/recalls?utm_source=github&utm_campaign=wmi_v16_readme)
+- [LMX Forthing WMI Decoder](https://www.sinoev.net/vin/wmi/lmx?utm_source=github&utm_campaign=wmi_v16_readme)
